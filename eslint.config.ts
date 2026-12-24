@@ -31,7 +31,7 @@ export default defineConfig(
         ...globals.browser,
       },
       parserOptions: {
-        project: ['./tsconfig.json', './tsconfig.vitest.json'],
+        project: ['./tsconfig.eslint.json'],
       },
     },
     rules: {

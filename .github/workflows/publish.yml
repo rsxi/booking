@@ -27,8 +27,10 @@ jobs:
           cache: maven
       - uses: actions/setup-node@v6
         with:
-          node-version: '24'
+          node-version: '24.23.0'
           cache: npm
+      - name: Install pinned npm
+        run: npm install --global npm@12.2.3 --no-audit --no-fund
       - name: Build frontend and backend
         run: bash scripts/build.sh
       - name: Build local test image
@@ -47,6 +49,7 @@ jobs:
           done
           test "$ready" = 1
           BOOKING_URL=http://localhost:18080 python3 scripts/smoke_test.py
+          BOOKING_URL=http://localhost:18080 ./node_modules/.bin/vitest run booking-flow.e2e.spec.tsx
       - name: Set image name
         if: github.event_name != 'pull_request'
         id: meta
