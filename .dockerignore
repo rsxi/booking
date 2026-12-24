@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!docker/
+!docker/entrypoint.sh
+!target/
+target/*
+!target/booking-0.0.1-SNAPSHOT.jar

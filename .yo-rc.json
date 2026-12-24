@@ -1,0 +1,22 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "booking",
+    "buildTool": "maven",
+    "cacheProvider": "no",
+    "clientFramework": "react",
+    "creationTimestamp": 1702311161576,
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "enableHibernateCache": false,
+    "enableTranslation": false,
+    "entities": [],
+    "jhipsterVersion": "9.5.0",
+    "nativeLanguage": "en",
+    "packageName": "com.example.booking",
+    "prodDatabaseType": "postgresql",
+    "serviceDiscoveryType": "no",
+    "skipUserManagement": false
+  }
+}

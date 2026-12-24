@@ -1,0 +1,18 @@
+application {
+  config {
+    baseName booking
+    applicationType monolith
+    packageName com.example.booking
+    authenticationType jwt
+    buildTool maven
+    clientFramework react
+    databaseType sql
+    devDatabaseType postgresql
+    prodDatabaseType postgresql
+    cacheProvider no
+    enableHibernateCache false
+    skipUserManagement false
+    enableTranslation false
+    serviceDiscoveryType no
+  }
+}
